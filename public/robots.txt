@@ -3,3 +3,5 @@ Allow: /
 Disallow: /admin
 Disallow: /consulta
 Disallow: /login
+
+Sitemap: https://proyectofinaltec2.vercel.app/sitemap.xml
