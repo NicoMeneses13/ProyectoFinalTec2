@@ -25,3 +25,7 @@ dist-ssr
 
 # Archivos locales de la herramienta de desarrollo
 .claude/
+CLAUDE.md
+
+# Informe técnico (entregable aparte, no va en el repositorio)
+informe/

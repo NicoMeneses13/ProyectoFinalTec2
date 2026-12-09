@@ -48,6 +48,16 @@ body {
   background: var(--color-fondo);
 }
 
+/* El contenido ocupa el alto disponible, así el footer queda abajo aunque la página sea corta */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#root > main {
+  flex: 1;
+}
+
 img,
 svg {
   max-width: 100%;
