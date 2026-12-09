@@ -1,0 +1,118 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.header__barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 64px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header :focus-visible {
+  outline-color: #fff;
+}
+
+.header__toggle {
+  display: none;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: var(--radio);
+  padding: 6px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header__nav a:not(.btn) {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+}
+.header__nav a:not(.btn):hover {
+  border-bottom-color: var(--color-acento);
+}
+
+.header__sesion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* El botón de cerrar sesión dentro del header se ve como botón secundario claro */
+.header__sesion button {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: var(--radio);
+  padding: 8px 16px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.header__sesion button:hover {
+  background: #fff;
+  color: var(--color-primario);
+}
+
+/* ---------- Móvil y tablet pequeña ---------- */
+@media (max-width: 820px) {
+  .header__toggle {
+    display: inline-block;
+  }
+
+  .header__nav {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 12px;
+    padding: 8px 0 16px;
+  }
+  .header__nav--abierto {
+    display: flex;
+  }
+  .header__nav ul {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .header__nav a:not(.btn) {
+    display: block;
+    padding: 10px 0;
+  }
+  .header__sesion {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

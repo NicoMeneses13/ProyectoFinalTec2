@@ -1,0 +1,99 @@
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
+  color: #fff;
+  padding: 48px 0;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.hero__contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero__contenido img {
+  justify-self: center;
+  width: 100%;
+  max-width: 480px;
+}
+
+.hero__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.hero__btn-claro {
+  color: #fff;
+  border-color: #fff;
+}
+.hero__btn-claro:hover {
+  background: #fff;
+  color: var(--color-primario);
+}
+
+.hero :focus-visible {
+  outline-color: #fff;
+}
+
+/* ---------- Secciones ---------- */
+.seccion {
+  padding: 56px 0;
+}
+.seccion--alterna {
+  background: #e9eef3;
+}
+
+.seccion__intro {
+  max-width: 700px;
+  color: var(--color-texto-suave);
+  margin-bottom: 24px;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta--cargando {
+  min-height: 245px;
+  background: #dfe6ed;
+  box-shadow: none;
+}
+
+.servicio__icono {
+  font-size: 2rem;
+  margin: 0 0 8px;
+}
+
+.lista-valores {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contacto {
+  font-style: normal;
+  max-width: 560px;
+}
+.contacto p {
+  margin: 6px 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 820px) {
+  .hero__contenido {
+    grid-template-columns: 1fr;
+  }
+  .seccion {
+    padding: 36px 0;
+  }
+}

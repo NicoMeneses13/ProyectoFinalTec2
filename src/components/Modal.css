@@ -1,0 +1,29 @@
+.modal {
+  width: min(560px, calc(100% - 32px));
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  border: none;
+  border-radius: var(--radio);
+  color: var(--color-texto);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal::backdrop {
+  background: rgba(8, 43, 67, 0.6);
+}
+
+.modal__contenido {
+  padding: 24px;
+}
+
+.modal__contenido h2 {
+  margin-bottom: 16px;
+}
+
+.acciones-form {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}

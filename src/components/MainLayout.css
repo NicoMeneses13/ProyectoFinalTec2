@@ -1,0 +1,80 @@
+/* En el panel el bloque de usuario va en fila (anula la regla móvil del menú público) */
+.header__sesion.panel__usuario {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.panel__correo {
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.panel__rol {
+  background: var(--color-acento);
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.panel__menu {
+  background: var(--color-superficie);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.panel__menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.panel__menu a {
+  display: block;
+  padding: 14px 16px;
+  color: var(--color-primario);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.panel__menu a:hover {
+  background: var(--color-fondo);
+}
+.panel__menu a.activo {
+  border-bottom-color: var(--color-acento);
+}
+
+.panel__contenido {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+/* ---------- Pantalla de gestión (tabla + botones) ---------- */
+.gestion__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.gestion__encabezado h1 {
+  margin-bottom: 4px;
+}
+
+.gestion__descripcion {
+  margin: 0;
+  color: var(--color-texto-suave);
+}
+
+@media (max-width: 700px) {
+  .panel__menu a {
+    padding: 12px 10px;
+  }
+}
